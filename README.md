@@ -30,8 +30,8 @@ Exercícios do desafio prático do módulo **Fundamentos do C#**, da jornada de 
 ## ▶️ Como executar
 
 ```bash
-git clone https://github.com/SEU-USUARIO/desafio-pratico-csharp.git
-cd desafio-pratico-csharp
+git clone https://github.com/murilpcarneiro/DesafioPratico.git
+cd DesafioPratico
 dotnet run
 ```
 
